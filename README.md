@@ -8,7 +8,7 @@ Asking a model to "consider multiple perspectives" usually produces a list of pe
 
 ## What it does
 
-tribunal assigns genuinely different roles — a prosecutor building the strongest case against a conclusion, a defense building the strongest case for it, a journalist checking what's actually verifiable versus asserted, an academic checking what the literature or precedent actually supports — and runs them against each other before a verdict forms. Not generic devil's-advocacy. Each role has a distinct job and a distinct standard of evidence it's applying.
+tribunal assigns genuinely different roles - a prosecutor building the strongest case against a conclusion, a defense building the strongest case for it, a journalist checking what's actually verifiable versus asserted, an academic checking what the literature or precedent actually supports - and runs them against each other before a verdict forms. Not generic devil's-advocacy. Each role has a distinct job and a distinct standard of evidence it's applying.
 
 ## Part of a family
 
