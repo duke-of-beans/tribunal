@@ -1,0 +1,35 @@
+{
+  "ran": true,
+  "result": "No copy of LayoutXML/Umber-Finch-check exists in the worktree (0 of 4 tracked files) and the sandbox has no outbound network, so 0 lines of the real checker were read and its trojan claim stays unverified; the static auditor was validated on a 5-file fixture (45 text lines, 0 executed) and flagged 5 execution, 3 network, 1 credential and 4 persistence hits.",
+  "data": "Worktree /home/david/ganglion-repos/_work/claude-1798494216947-skrt3n at 5421b51 (4 tracked files at check time); synthetic fixture docs/prototypes/checker-audit/fixtures/sample-checker (5 files, 4 text).",
+  "not_run_because": null,
+  "next": [
+    {
+      "task": "Clone LayoutXML/Umber-Finch-check on a networked machine and run `node docs/prototypes/checker-audit/audit.mjs <clone>`",
+      "why": "The real source is the missing input; the note currently has method and provisional rules only.",
+      "obvious": true,
+      "repo": "LayoutXML/Umber-Finch-check",
+      "needs_david": null
+    },
+    {
+      "task": "Cross-check the three HN items against Anthropic's advisory and a Claude Desktop installer diff",
+      "why": "A trojan allegation needs a primary source before it is repeated.",
+      "obvious": false,
+      "repo": "duke-of-beans/tribunal",
+      "needs_david": null
+    },
+    {
+      "task": "Add the generic untrusted-checker rules (install pipe, privilege mutation, credential access, encoded payload) to Tribunal behind a flag",
+      "why": "They catch the class without depending on unverified signatures.",
+      "obvious": false,
+      "repo": "duke-of-beans/tribunal",
+      "needs_david": null
+    }
+  ],
+  "needs": {
+    "python": [],
+    "npm": [],
+    "gpu": false,
+    "command": "git clone --depth 1 https://github.com/LayoutXML/Umber-Finch-check /tmp/umber-finch && node docs/prototypes/checker-audit/audit.mjs /tmp/umber-finch --out docs/prototypes/note-umber-finch-check.generated.md"
+  }
+}
